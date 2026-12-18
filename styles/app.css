@@ -427,6 +427,16 @@ section {
   border-radius: 3px;
 }
 
+@media (max-width: 860px) {
+  .about-grid {
+    display: block;
+  }
+
+  .about-grid p {
+    max-width: max-content;
+  }
+}
+
 
 /* ---------- projects ---------- */
 
